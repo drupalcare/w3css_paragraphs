@@ -1,0 +1,21 @@
+# Deprecations raised by contributed modules this module depends on, not by this module.
+# Measured 2026-11-29 on drupal.org CI with core 11.6-dev (pipeline 1074472): 9 deprecations,
+# none from w3css_paragraphs. The drupal.org CI template appends core's own ignore list to this file.
+# See https://www.drupal.org/node/3285162 for the format.
+# Remove each line once the module named in it ships the fix.
+
+# paragraphs and field_group: hook_module_implements_alter without #[LegacyModuleImplementsAlter].
+%^(paragraphs|field_group)_module_implements_alter without a #\[LegacyModuleImplementsAlter\] attribute is deprecated%
+
+# entity_reference_revisions: hooks autoloaded from entity_reference_revisions.views.inc.
+%^Autoloading hooks in the file \(modules/contrib/entity_reference_revisions/entity_reference_revisions\.views\.inc\) is deprecated%
+
+# field_group: plugin manager without attribute discovery.
+%^Not supporting attribute discovery in Drupal\\field_group\\FieldGroupFormatterPluginManager is deprecated%
+
+# field_group: theme hook files and template_preprocess functions.
+%^Providing a file for theme hook (horizontal_tabs|field_group_html_element) is deprecated%
+%^Providing template_preprocess_(horizontal_tabs|field_group_html_element)\(\) is deprecated%
+
+# field_group: drupal_static() with its own key.
+%^Calling drupal_static\(\) with "field_group_field_info_max_weight" as argument is deprecated%
