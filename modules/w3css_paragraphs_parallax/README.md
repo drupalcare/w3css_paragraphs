@@ -65,6 +65,10 @@ Card: Add 2px or 4px bordered shadow.
 W3CSS Classes: One extra field for any w3.css classes.
 
 
+# DOCUMENTATION AND DEMO
+Documentation: https://docs.flashwebcenter.com/w3css-paragraphs/parallax-and-parallax-section
+Demo: https://w3css.flashwebcenter.com/w3css-paragraphs/components/parallax
+
 # DEPENDENCIES
 W3CSS Theme: https://www.drupal.org/project/d8w3css
 W3CSS Paragraphs: https://www.drupal.org/project/w3css_paragraphs

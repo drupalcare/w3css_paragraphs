@@ -20,7 +20,7 @@
     "support": {
         "issues": "https://www.drupal.org/project/issues/w3css_paragraphs",
         "source": "https://git.drupalcode.org/project/w3css_paragraphs",
-        "docs": "https://www.drupal.org/docs/contributed-modules/w3css_paragraphs"
+        "docs": "https://docs.flashwebcenter.com/w3css-paragraphs"
     },
     "require": {
         "php": ">=8.3",

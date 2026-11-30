@@ -13,6 +13,10 @@ The main module has the two basic paragraph types, Simple (a title, text and a
 link) and Image. Each other paragraph type is in its own sub-module. All images
 use the Media module.
 
+- Documentation:
+  [docs.flashwebcenter.com/w3css-paragraphs](https://docs.flashwebcenter.com/w3css-paragraphs)
+- Demo of every component:
+  [w3css.flashwebcenter.com/w3css-paragraphs](https://w3css.flashwebcenter.com/w3css-paragraphs)
 - Project page:
   [drupal.org/project/w3css_paragraphs](https://www.drupal.org/project/w3css_paragraphs)
 - Issue queue:
@@ -81,31 +85,31 @@ Accordion item headings use the next level down. A theme that targets
 
 ## Paragraph types
 
-- W3CSS Paragraphs 3D Carousel (images)
-- W3CSS Paragraphs 3D Carousel (text)
-- W3CSS Paragraphs 3D Flip Box
-- W3CSS Paragraphs Accordion
-- W3CSS Paragraphs Card
-- W3CSS Paragraphs Contact Form
-- W3CSS Paragraphs Content Type
-- W3CSS Paragraphs Custom Block
-- W3CSS Paragraphs Drupal Block
-- W3CSS Paragraphs Hero
-- W3CSS Paragraphs Hero Full Width
-- W3CSS Paragraphs Image
-- W3CSS Paragraphs Image Overlay
-- W3CSS Paragraphs Modal
-- W3CSS Paragraphs Parallax
-- W3CSS Paragraphs Simple
-- W3CSS Paragraphs Slideshow
-- W3CSS Paragraphs Tabs (horizontal or vertical)
-- W3CSS Paragraphs One Column
-- W3CSS Paragraphs Three Columns
-- W3CSS Paragraphs Two Columns
-- W3CSS Paragraphs Quicklinks
-- W3CSS Paragraphs Responsive Image
-- W3CSS Paragraphs Views
-- W3CSS Paragraphs Webform
+- W3CSS Paragraphs 3D Carousel (images): [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/3d-carousel), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/3d-carousel)
+- W3CSS Paragraphs 3D Carousel (text): [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/3d-carousel), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/3d-carousel)
+- W3CSS Paragraphs 3D Flip Box: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/3d-flip-box), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/3d-flip-box)
+- W3CSS Paragraphs Accordion: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/accordion-and-accordion-section), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/accordion)
+- W3CSS Paragraphs Card: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/card), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/card)
+- W3CSS Paragraphs Contact Form: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/webform-and-contact), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/webform-contact)
+- W3CSS Paragraphs Content Type: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/building-a-page-with-the-w3css-paragraphs-content-type), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs)
+- W3CSS Paragraphs Custom Block: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/drupal-block-and-block-content), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/drupal-block-block-content)
+- W3CSS Paragraphs Drupal Block: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/drupal-block-and-block-content), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/drupal-block-block-content)
+- W3CSS Paragraphs Hero: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/hero-and-hero-full-width), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/hero-hero-full-width)
+- W3CSS Paragraphs Hero Full Width: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/hero-and-hero-full-width), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/hero-hero-full-width)
+- W3CSS Paragraphs Image: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/simple-image-and-w3css-shared), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/image)
+- W3CSS Paragraphs Image Overlay: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/image-overlay), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/image-overlay)
+- W3CSS Paragraphs Modal: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/modal), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/modal)
+- W3CSS Paragraphs Parallax: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/parallax-and-parallax-section), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/parallax)
+- W3CSS Paragraphs Simple: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/simple-image-and-w3css-shared), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/simple)
+- W3CSS Paragraphs Slideshow: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/slideshow-and-slideshow-section), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/slideshow)
+- W3CSS Paragraphs Tabs (horizontal or vertical): [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/tabs-and-tab-section), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/tabs)
+- W3CSS Paragraphs One Column: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/one-two-and-three-columns), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/one-two-three-columns)
+- W3CSS Paragraphs Three Columns: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/one-two-and-three-columns), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/one-two-three-columns)
+- W3CSS Paragraphs Two Columns: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/one-two-and-three-columns), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/one-two-three-columns)
+- W3CSS Paragraphs Quicklinks: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/quicklinks), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/quicklinks)
+- W3CSS Paragraphs Responsive Image: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/responsive-image-narrow-and-wide), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/responsive-image-narrow-wide)
+- W3CSS Paragraphs Views: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/views), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/views)
+- W3CSS Paragraphs Webform: [Documentation](https://docs.flashwebcenter.com/w3css-paragraphs/webform-and-contact), [Demo](https://w3css.flashwebcenter.com/w3css-paragraphs/components/webform-contact)
 
 The Menu paragraph type was removed in 2.0.x. A site that has the W3CSS
 Paragraphs Menu module enabled can update as usual: the module stays as an

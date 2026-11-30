@@ -11,13 +11,13 @@
             "role": "Maintainer"
         }
     ],
-    "homepage": "https://drupal.org/project/w3css_paragraphs_parallax",
+    "homepage": "https://drupal.org/project/w3css_paragraphs",
   "require": {
     "drupal/core": "^11.3 || ^12",
     "drupal/w3css_paragraphs": "*"
   },
     "support": {
-        "issues": "https://drupal.org/project/issues/w3css_paragraphs_parallax",
-        "source": "https://git.drupalcode.org/project/w3css_paragraphs_parallax"
+        "issues": "https://drupal.org/project/issues/w3css_paragraphs",
+        "source": "https://git.drupalcode.org/project/w3css_paragraphs"
     }
 }
