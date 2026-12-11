@@ -118,7 +118,8 @@ function _w3css_paragraphs_display_groups_unmodified(EntityFormDisplayInterface 
     }
     // Sets, not lists: 1.x update hooks appended children, so the order varies
     // on untouched sites. The widgets' weights set the order on the form and
-    // are not changed. A child with no widget is the stale 1.x quicklinks entry.
+    // are not changed. A child with no widget is the stale 1.x quicklinks
+    // entry.
     $children = $current[$name]['children'] ?? [];
     if ($name !== $tab) {
       $children = array_filter($children, static fn(string $child): bool => isset($current[$child]) || $display->getComponent($child) !== NULL);

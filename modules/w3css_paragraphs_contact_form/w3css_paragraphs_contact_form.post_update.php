@@ -8,7 +8,7 @@
 declare(strict_types=1);
 
 /**
- * Switches contact paragraph displays to the module's own contact form formatter.
+ * Switches contact paragraph displays to the module's contact form formatter.
  */
 function w3css_paragraphs_contact_form_post_update_own_formatter(): string {
   // The contact_formatter module has no release for Drupal 11.3 or later.

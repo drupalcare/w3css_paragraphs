@@ -41,17 +41,6 @@ class W3cssParagraphsContentHooks {
   }
 
   /**
-   * Implements hook_theme().
-   */
-  // Function w3css_paragraphs_content_theme($existing, $type, $theme, $path) {
-  // return [
-  // 'page__w3css_paragraphs_content' => [
-  // 'base hook' => 'page',
-  // ],
-  // ];
-  // }.
-
-  /**
    * Implements hook_preprocess_page() for page templates.
    *
    * @param array<string, mixed> $variables
@@ -70,7 +59,7 @@ class W3cssParagraphsContentHooks {
       // Unset left and right.
       unset($variables['page']['sidebar_first'], $variables['page']['sidebar_second']);
       $selected_regions = array_column($node->w3css_paragraphs_disable_region->getValue(), 'value');
-      foreach ($selected_regions as $x => $selected_region) {
+      foreach ($selected_regions as $selected_region) {
         switch ($selected_region) {
           case 'header':
             unset($variables['page']['header']);

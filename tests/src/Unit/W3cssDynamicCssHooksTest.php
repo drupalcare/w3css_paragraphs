@@ -11,7 +11,6 @@ use Drupal\Core\Entity\EntityInterface;
 use Drupal\Core\Hook\Attribute\Hook;
 use Drupal\Core\State\StateInterface;
 use Drupal\w3css_paragraphs\Hook\W3cssDynamicCssHooks;
-use Drupal\w3css_paragraphs\Hook\W3cssPreprocessHooks;
 use Drupal\w3css_paragraphs\Service\Css\W3cssCssBuilderInterface;
 use Drupal\w3css_paragraphs\Service\Css\W3cssCssFileManagerInterface;
 use Drupal\w3css_paragraphs\Service\Css\W3cssCssValidator;

@@ -30,6 +30,18 @@ function w3css_paragraphs_custom_block_post_update_restore_block_field(): string
   $moduleHandler->loadInclude('w3css_paragraphs', 'install');
   $form = 'core.entity_form_display.paragraph.w3css_custom_block.default';
   $view = 'core.entity_view_display.paragraph.w3css_custom_block.default';
+  // Read the site's choice before the field exists. Creating a field config
+  // re-saves every display of its bundle (core FieldHooks::fieldConfigInsert()
+  // and EntityDisplayRebuilder), and a loaded display lists a field it has no
+  // entry for as hidden (EntityDisplayBase::init()). After that, stored config
+  // cannot tell a field the site hid from one the display never had.
+  $siteChoice = [];
+  foreach ([$form, $view] as $configName) {
+    // getOriginal() without overrides: the site's stored choice, not a
+    // settings.php override.
+    $stored = \Drupal::config($configName);
+    $siteChoice[$configName] = $stored->isNew() || is_array($stored->getOriginal('content.' . $field, FALSE)) || $stored->getOriginal('hidden.' . $field, FALSE) !== NULL;
+  }
   _w3css_paragraphs_update_fields_from_yml($module, [
     'field.storage.paragraph.' . $field,
     'field.field.paragraph.w3css_custom_block.' . $field,
@@ -46,7 +58,9 @@ function w3css_paragraphs_custom_block_post_update_restore_block_field(): string
     if (!is_array($record) || !$display instanceof EntityDisplayInterface || !isset($record['content'][$field])) {
       continue;
     }
-    if ($display->getComponent($field) !== NULL || isset($display->get('hidden')[$field])) {
+    // A display that already had an entry keeps it as set. A display the
+    // helper just created from the shipped YAML already carries the component.
+    if ($siteChoice[$configName]) {
       continue;
     }
     $display->setComponent($field, $record['content'][$field]);

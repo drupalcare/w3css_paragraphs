@@ -87,7 +87,7 @@ class W3cssParagraphsUpdatePathTest extends KernelTestBase {
    * The whole chain can run on an up-to-date site, twice, without throwing.
    */
   public function testUpdateChainIsRerunnable(): void {
-    foreach ([1, 2] as $unused) {
+    for ($run = 1; $run <= 2; $run++) {
       w3css_paragraphs_update_9001();
       w3css_paragraphs_update_9002();
       w3css_paragraphs_update_9003();
