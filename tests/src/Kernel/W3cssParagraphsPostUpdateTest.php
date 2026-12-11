@@ -98,6 +98,11 @@ class W3cssParagraphsPostUpdateTest extends KernelTestBase {
   /**
    * Lists the groups under a parent, at any depth.
    *
+   * @param array<string, array<string, mixed>> $groups
+   *   All groups, keyed by name.
+   * @param string $parent
+   *   The parent group name.
+   *
    * @return array<string, array<string, mixed>>
    *   Groups keyed by name.
    */
@@ -118,6 +123,11 @@ class W3cssParagraphsPostUpdateTest extends KernelTestBase {
 
   /**
    * Lists the widgets inside a tab, at any depth, sorted.
+   *
+   * @param array<string, array<string, mixed>> $groups
+   *   All groups, keyed by name.
+   * @param string $tab
+   *   The tab group name.
    *
    * @return list<string>
    *   Field names.
@@ -148,6 +158,11 @@ class W3cssParagraphsPostUpdateTest extends KernelTestBase {
 
   /**
    * Rewrites a form display's field groups.
+   *
+   * @param string $bundle
+   *   The paragraph bundle.
+   * @param array<string, array<string, mixed>> $groups
+   *   The groups to write, keyed by name.
    */
   protected function writeGroups(string $bundle, array $groups): void {
     $display = $this->formDisplay($bundle);
@@ -356,18 +371,18 @@ class W3cssParagraphsPostUpdateTest extends KernelTestBase {
     $shipped = (new FileStorage($this->root . '/' . $this->container->get('extension.list.module')->getPath('w3css_paragraphs') . '/config/optional'))->read('paragraphs.paragraphs_type.w3css_simple');
     $this->assertNotEmpty($shipped['icon_uuid'], 'The shipped type carries an icon uuid.');
 
-    $simple = $storage->load('w3css_simple');
+    $simple = ParagraphsType::load('w3css_simple');
     $simple->set('icon_uuid', NULL);
     $simple->set('icon_default', NULL);
     $simple->save();
-    $this->assertEmpty($storage->load('w3css_simple')->get('icon_uuid'));
+    $this->assertEmpty(ParagraphsType::load('w3css_simple')->get('icon_uuid'));
 
     // A type with its own icon keeps it.
-    $image = $storage->load('w3css_image');
+    $image = ParagraphsType::load('w3css_image');
     $image->set('icon_uuid', NULL);
     $image->set('icon_default', NULL);
     $image->save();
-    $image = $storage->load('w3css_image');
+    $image = ParagraphsType::load('w3css_image');
     $image->set('icon_uuid', 'aaaaaaaa-bbbb-4ccc-8ddd-eeeeeeeeeeee');
     $image->save();
 
@@ -376,15 +391,15 @@ class W3cssParagraphsPostUpdateTest extends KernelTestBase {
     $this->assertStringContainsString('w3css_simple', $first);
     $this->assertStringNotContainsString('w3css_image', $first);
     $storage->resetCache();
-    $this->assertNotEmpty($storage->load('w3css_simple')->get('icon_uuid'));
-    $this->assertSame($shipped['icon_default'], $storage->load('w3css_simple')->get('icon_default'));
-    $iconAfterFirst = $storage->load('w3css_simple')->get('icon_uuid');
-    $this->assertSame('aaaaaaaa-bbbb-4ccc-8ddd-eeeeeeeeeeee', $storage->load('w3css_image')->get('icon_uuid'));
+    $this->assertNotEmpty(ParagraphsType::load('w3css_simple')->get('icon_uuid'));
+    $this->assertSame($shipped['icon_default'], ParagraphsType::load('w3css_simple')->get('icon_default'));
+    $iconAfterFirst = ParagraphsType::load('w3css_simple')->get('icon_uuid');
+    $this->assertSame('aaaaaaaa-bbbb-4ccc-8ddd-eeeeeeeeeeee', ParagraphsType::load('w3css_image')->get('icon_uuid'));
 
     // Idempotent.
     $this->assertSame('No paragraph type needed an icon.', w3css_paragraphs_post_update_bundle_type_icons());
     $storage->resetCache();
-    $this->assertSame($iconAfterFirst, $storage->load('w3css_simple')->get('icon_uuid'));
+    $this->assertSame($iconAfterFirst, ParagraphsType::load('w3css_simple')->get('icon_uuid'));
   }
 
   /**
@@ -435,7 +450,8 @@ class W3cssParagraphsPostUpdateTest extends KernelTestBase {
     $after = $config->read($name);
     $this->assertSame('w3css_contact_form', $after['content']['w3css_content_contact']['type']);
     $this->assertSame([], $after['content']['w3css_content_contact']['settings']);
-    $this->assertSame($titleBefore, $after['content']['w3css_content_title'] ?? NULL, 'Other components are untouched.');
+    // Key order of a stored component differs between core versions.
+    $this->assertEquals($titleBefore, $after['content']['w3css_content_title'] ?? NULL, 'Other components are untouched.');
 
     // Idempotent.
     $this->assertSame('Contact form formatter switched on 0 paragraph displays.', w3css_paragraphs_contact_form_post_update_own_formatter());

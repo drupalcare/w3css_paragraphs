@@ -198,7 +198,9 @@ function w3css_paragraphs_post_update_organize_display_groups(): string {
 /**
  * Generates CSS files for existing paragraphs and content nodes.
  */
-function w3css_paragraphs_post_update_generate_css(array &$sandbox): string {
+function w3css_paragraphs_post_update_generate_css(mixed &$sandbox): string {
+  // Typed mixed because the one-line docblock rule leaves no room for an
+  // array shape; the batch always passes an array.
   // Paragraphs first, then nodes: a node's references name the revision that
   // is public, which wins where 1.x left a published paragraph non-default.
   // Until a file exists the page head fallback keeps the look, so a failure
