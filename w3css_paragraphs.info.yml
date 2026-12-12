@@ -1,6 +1,6 @@
 name: 'W3CSS Paragraphs'
 type: module
-description: 'Provides ready-made paragraph types built with the W3.CSS framework, with the Simple and Image types included.'
+description: 'Provides ready-made paragraph types built with the W3.CSS framework, with the Simple and Image types included. <a href="https://docs.flashwebcenter.com/w3css-paragraphs">Documentation</a>, <a href="https://w3css.flashwebcenter.com/w3css-paragraphs/w3css-paragraphs-simple-183">Live demo</a>'
 package: 'W3CSS'
 configure: w3css_paragraphs.settings
 core_version_requirement: ^11.3 || ^12
