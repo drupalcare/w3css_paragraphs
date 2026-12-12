@@ -1,6 +1,6 @@
 /* The W3CSS Paragraphs header band: logo, name and purpose, as on the other product
-   settings pages. Colours follow the admin theme; the rule under the band is
-   the W3CSS Paragraphs palette colour. */
+   settings pages. Colors follow the admin theme; the rule under the band is
+   the W3CSS Paragraphs palette color. */
 .w3css-paragraphs-settings__band {
   display: flex;
   align-items: center;

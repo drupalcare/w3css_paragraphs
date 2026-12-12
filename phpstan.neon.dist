@@ -22,3 +22,15 @@ parameters:
     # analysed a single file.
     - vendor/ (?)
     - node_modules/ (?)
+  ignoreErrors:
+    # PHPUnit 12.5 (Drupal 12) reports a mock object that never receives an
+    # expectation unless the class carries #[AllowMockObjectsWithoutExpectations].
+    # The attribute class exists only from PHPUnit 12.5; on PHPUnit 11
+    # (Drupal 10 and 11) PHP ignores an unknown attribute at runtime, so the
+    # same test runs on every supported core. Only the missing class on
+    # PHPUnit 11 is ignored; reportUnmatched is off because PHPUnit 12.5 has it.
+    -
+      identifier: attribute.notFound
+      message: '#AllowMockObjectsWithoutExpectations#'
+      path: tests/src/Unit/W3cssDynamicCssHooksTest.php
+      reportUnmatched: false
