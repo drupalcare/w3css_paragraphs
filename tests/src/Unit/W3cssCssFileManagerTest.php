@@ -270,7 +270,7 @@ final class W3cssCssFileManagerTest extends TestCase {
     $libraries = $registrar->buildLibraries();
     $this->assertSame(['dynamic--' . self::KEY], array_keys($libraries));
     $uri = W3cssCssFileManagerInterface::DIRECTORY . '/' . $this->files()[0];
-    $this->assertSame(['weight' => 1000, 'minified' => TRUE], $libraries['dynamic--' . self::KEY]['css']['theme'][$uri]);
+    $this->assertSame(['minified' => TRUE], $libraries['dynamic--' . self::KEY]['css']['theme'][$uri]);
   }
 
 }

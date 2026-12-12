@@ -69,6 +69,9 @@ class W3cssParagraphsLifecycleTest extends KernelTestBase {
 
   /**
    * Data provider: one row per module.
+   *
+   * @return array<string, array{string}>
+   *   Rows keyed by module name.
    */
   public static function moduleProvider(): array {
     $rows = [];

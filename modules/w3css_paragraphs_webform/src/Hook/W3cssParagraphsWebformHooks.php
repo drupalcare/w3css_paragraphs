@@ -16,7 +16,7 @@ class W3cssParagraphsWebformHooks {
   /**
    * Implements hook_help().
    *
-   * @return string|\Stringable|null
+   * @return string|null
    *   The help text, or NULL when there is none.
    */
   #[Hook('help')]

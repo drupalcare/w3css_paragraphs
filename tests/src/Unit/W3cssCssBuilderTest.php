@@ -146,6 +146,15 @@ final class W3cssCssBuilderTest extends TestCase {
   /**
    * Tests hostile stored values: nothing emitted, and the value is not logged.
    *
+   * @param string $type
+   *   The entity type.
+   * @param string $bundle
+   *   The bundle.
+   * @param array<string, mixed> $values
+   *   The stored field values.
+   * @param string $canary
+   *   A string that must not reach the log.
+   *
    * @dataProvider hostileStoredValues
    */
   #[DataProvider('hostileStoredValues')]

@@ -50,7 +50,7 @@ w3css-framework:
     gpl-compatible: true
   css:
     base:
-      css/w3-modern.css: { weight: -11 }
+      css/w3-modern.css: { }
 
 w3css-paragraphs:
   css:

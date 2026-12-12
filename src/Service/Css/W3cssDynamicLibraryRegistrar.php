@@ -36,8 +36,10 @@ final class W3cssDynamicLibraryRegistrar implements W3cssDynamicLibraryRegistrar
         'header' => FALSE,
         'css' => [
           'theme' => [
+            // No weight here: core 11.5 deprecates a custom CSS weight in a
+            // library definition. W3cssDynamicCssHooks::cssAlter() sets
+            // ASSET_WEIGHT on the built asset.
             $uri => [
-              'weight' => self::ASSET_WEIGHT,
               'minified' => TRUE,
             ],
           ],

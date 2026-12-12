@@ -114,7 +114,7 @@ class W3cssParagraphsUpdatePathTest extends KernelTestBase {
       ->getStorage('entity_form_display')
       ->load('paragraph.w3css_simple.default');
     $children = $display->getThirdPartySetting('field_group', 'w3css_tab_content')['children'];
-    $this->assertSame(1, count(array_keys($children, 'w3css_content_link_title_attr', TRUE)));
+    $this->assertCount(1, array_keys($children, 'w3css_content_link_title_attr', TRUE));
   }
 
   /**
