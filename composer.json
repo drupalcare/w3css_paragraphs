@@ -26,7 +26,7 @@
         "php": ">=8.3",
         "drupal/core": "^11.3 || ^12",
         "drupal/entity_reference_revisions": "^1.12",
-        "drupal/field_group": "^3.6 || ^4",
+        "drupal/field_group": "^3.6 || ^4 || ^5",
         "drupal/paragraphs": "^1.17"
     },
     "conflict": {
