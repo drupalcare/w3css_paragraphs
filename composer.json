@@ -36,6 +36,7 @@
         "drupal/d8w3css": "W3CSS Theme 3.x: the module is built for it"
     },
     "require-dev": {
+        "drupal/contact": "^1.0",
         "drupal/core-dev": "^11.3 || ^12"
     },
     "minimum-stability": "dev",
