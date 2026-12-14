@@ -1,5 +1,7 @@
 # Upgrading W3CSS Paragraphs from 1.0.20 to 2.0
 
+Every command in this guide, in the order you run it, is also listed on one page: `docs/COMMANDS.md`.
+
 This guide covers every change between W3CSS Paragraphs 1.0.20 (the last 1.x release) and 2.0, and every step a site owner or theme author has to take. It is long on purpose: read the sections that apply to your site and skip the rest. A complete, automatically generated list of every changed file, setting, class and library is in `docs/UPGRADE-1.0.20-TO-2.0.0.md`. This guide does not repeat it. The documentation for the module is at https://docs.flashwebcenter.com/w3css-paragraphs.
 
 ## Who should read this

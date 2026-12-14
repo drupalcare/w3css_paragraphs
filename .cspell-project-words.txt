@@ -49,3 +49,4 @@ selectify
 ttps
 bodydisplay
 stylescript
+updatedb
