@@ -5,6 +5,11 @@
  * Filename:     w3css-paragraphs-modal.js
  * Website:      https://www.flashwebcenter.com
  * Developer:    Alaa Haddad https://www.alaahaddad.com.
+ *
+ * @param {Object} Drupal
+ *   The Drupal global object.
+ * @param {Function} once
+ *   Core's once() helper, so each element is set up one time.
  */
 ((Drupal, once) => {
   // Old selector to BEM classes, for templates copied into a theme or a site.

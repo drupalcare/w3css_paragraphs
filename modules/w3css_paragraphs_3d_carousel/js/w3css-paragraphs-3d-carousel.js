@@ -1,5 +1,6 @@
 /**
- * @param Drupal
+ * @param {Object} Drupal
+ *   The Drupal global object.
  * @file
  * W3CSS Paragraphs 3D Carousel
  *

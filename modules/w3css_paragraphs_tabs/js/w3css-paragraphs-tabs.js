@@ -5,6 +5,11 @@
  * Filename:     w3css-paragraphs-tabs.js
  * Website:      https://www.flashwebcenter.com
  * Developer:    Alaa Haddad https://www.alaahaddad.com.
+ *
+ * @param {Object} Drupal
+ *   The Drupal global object.
+ * @param {Function} once
+ *   Core's once() helper, so each element is set up one time.
  */
 ((Drupal, once) => {
   const ACTIVE = 'w3css-tabs__button--active';

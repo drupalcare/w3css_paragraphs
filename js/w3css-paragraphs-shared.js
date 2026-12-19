@@ -5,6 +5,9 @@
  * Filename:     w3css-paragraphs-shared.js
  * Website:      https://www.flashwebcenter.com
  * Developer:    Alaa Haddad https://www.alaahaddad.com.
+ *
+ * @param {Object} Drupal
+ *   The Drupal global object.
  */
 ((Drupal) => {
   /**
