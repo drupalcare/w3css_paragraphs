@@ -8,7 +8,7 @@
  * Website:      https://www.flashwebcenter.com
  * Developer:    Alaa Haddad https://www.alaahaddad.com.
  */
-(function (Drupal) {
+(function w3cssParagraphs3dCarouselScript(Drupal) {
   const FORWARD = 'forward';
   const BACKWARD = 'backward';
   const ITEM_ACTIVE = 'w3css-3d-carousel__item--active';

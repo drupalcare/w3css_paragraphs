@@ -8,7 +8,7 @@
  * Website:      https://www.flashwebcenter.com
  * Developer:    Alaa Haddad https://www.alaahaddad.com.
  */
-(function (Drupal) {
+(function w3cssParagraphsSlideshowScript(Drupal) {
   const NAV_ACTIVE = 'w3css-slideshow__nav-button--active';
 
   // Old selector to BEM classes, for templates copied into a theme or a site.
